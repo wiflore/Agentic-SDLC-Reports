@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "title": "Iteration Report — EMA Sprint 17",
+    "slug": "ema-sprint-17",
+    "team": "EMA Platform Team"
+  },
+  "charts": {
+    "velocity": [
+      {"label": "S13", "value": 42},
+      {"label": "S14", "value": 40},
+      {"label": "S15", "value": 38},
+      {"label": "S16", "value": 41},
+      {"label": "S17", "value": 39}
+    ],
+    "velocity_target": 42,
+    "sp_by_seniority": [
+      {"label": "S15", "bands": {"A1-A2": 6, "A3-A4": 20, "A5+": 12}},
+      {"label": "S16", "bands": {"A1-A2": 8, "A3-A4": 21, "A5+": 12}},
+      {"label": "S17", "bands": {"A1-A2": 7, "A3-A4": 19, "A5+": 13}}
+    ],
+    "gauges": [
+      {"label": "Defect leakage", "value": 9, "good_below": 15},
+      {"label": "Rework effort", "value": 12, "good_below": 15},
+      {"label": "Cap. on bugs", "value": 18, "good_below": 25}
+    ]
+  },
+  "groups": [
+    {
+      "name": "Delivery",
+      "metrics": [
+        {"name": "Total SP delivered", "value": "39", "target": "42", "status": "warn"},
+        {"name": "Avg SP / person", "value": "4.9", "status": "good"},
+        {"name": "Avg hours / SP", "value": "6.1 h", "status": "good"}
+      ]
+    },
+    {
+      "name": "Capacity (FTE)",
+      "metrics": [
+        {"name": "Total capacity (person)", "value": "6.2 FTE", "status": "good"},
+        {"name": "Capacity on stories", "value": "63%", "status": "good"},
+        {"name": "Capacity on bugs", "value": "18%", "status": "warn", "note": "⚠ denominator reconstructed"}
+      ]
+    },
+    {
+      "name": "Quality & Defects",
+      "metrics": [
+        {"name": "Defects closed (non-prod)", "value": "7", "status": "good"},
+        {"name": "Defects closed (prod)", "value": "1", "status": "good"},
+        {"name": "Defect leakage % (count)", "value": "12.5%", "status": "warn", "note": "⚠ escaped ÷ total"},
+        {"name": "Rework effort % (closed)", "value": "12%", "target": "<15%", "status": "good"}
+      ]
+    }
+  ]
+}
